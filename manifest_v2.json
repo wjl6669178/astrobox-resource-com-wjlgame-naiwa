@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "com.wjlgame.Naiwa",
+    "restype": "quick_app",
+    "name": "奶蛙",
+    "description": "可爱的奶娃来袭！目前有两个场景，两个动作并且完全免费！想要游玩更多免费游戏欢迎进群:1135224994，我是一名坚持为爱发电的创作者，如果各位觉得我做的应用不错的话，欢迎在爱发电里面支持我！我会继续做更多有意思的作品的！",
+    "preview": [
+      "media/mmexport1795840806796.jpg",
+      "media/mmexport1798260413902.jpg",
+      "media/mmexport1798260412310.jpg"
+    ],
+    "icon": "media/c2753c95ca9e0d83b34904feb1cc943c.webp",
+    "cover": "media/retouch_2026122612404038.jpg",
+    "author": [
+      {
+        "name": "bandbbs_2851475",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://afdian.com/a/Aa11451454188",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/奶蛙10pro.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
